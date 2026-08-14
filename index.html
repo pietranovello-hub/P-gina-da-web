@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meio Ambiente - Preservação e Sustentabilidade</title>
+    <style>
+        /* Estilos CSS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            color: #1b3a1b;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2e7d32, #388e3c);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: #1b5e20;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 25px;
+            margin: 0 10px;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background: #4caf50;
+            transform: scale(1.05);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .intro {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .intro h2 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            padding: 8px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .card ul li::before {
+            content: "🌱";
+            position: absolute;
+            left: 0;
+        }
+
+        .card.urgente ul li::before {
+            content: "⚠️";
+        }
+
+        .acoes {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .acoes h2 {
+            color: #2e7d32;
+            margin-bottom: 20px;
+        }
+
+        .acoes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .acao-item {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .acao-item:hover {
+            background: #c8e6c9;
+            transform: scale(1.05);
+        }
+
+        .acao-item .icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .footer {
+            background: #1b3a1b;
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .footer a {
+            color: #a5d6a7;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Cabeçalho -->
+        <header>
+            <h1>🌍 Meio Ambiente</h1>
+            <p>Preservar para garantir um futuro sustentável para todos</p>
+        </header>
+
+        <!-- Navegação -->
+        <nav>
+            <a href="#intro">Início</a>
+            <a href="#problemas">Problemas</a>
+            <a href="#solucoes">Soluções</a>
+            <a href="#acoes">Como Ajudar</a>
+        </nav>
+
+        <!-- Introdução -->
+        <section id="intro" class="intro">
+            <h2>🌿 O que é Meio Ambiente?</h2>
+            <p>O meio ambiente é o conjunto de elementos naturais e artificiais que envolvem os seres vivos. Inclui a água, o ar, o solo, a fauna, a flora e todos os ecossistemas que sustentam a vida no planeta.</p>
+            <br>
+            <p><strong>Nosso compromisso:</strong> Proteger o meio ambiente é garantir qualidade de vida para as gerações atuais e futuras.</p>
+        </section>
+
+        <!-- Cards de Problemas e Soluções -->
+        <div class="cards">
+            <div id="problemas" class="card urgente">
+                <h3>⚠️ Problemas Ambientais</h3>
+                <ul>
+                    <li>Desmatamento e queimadas</li>
+                    <li>Poluição do ar e da água</li>
+                    <li>Mudanças climáticas</li>
+                    <li>Extinção de espécies</li>
+                    <li>Acúmulo de lixo e plásticos</li>
+                    <li>Escassez de água potável</li>
+                </ul>
+            </div>
+
+            <div id="solucoes" class="card">
+                <h3>✅ Soluções Sustentáveis</h3>
+                <ul>
+                    <li>Energias renováveis (solar, eólica)</li>
+                    <li>Reciclagem e economia circular</li>
+                    <li>Reflorestamento e conservação</li>
+                    <li>Agricultura sustentável</li>
+                    <li>Conservação da água</li>
+                    <li>Transporte ecológico</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>🌱 Como Você Pode Ajudar</h3>
+                <ul>
+                    <li>Reduza, reutilize, recicle</li>
+                    <li>Economize água e energia</li>
+                    <li>Plante árvores</li>
+                    <li>Prefira produtos sustentáveis</li>
+                    <li>Eduque e conscientize</li>
+                    <li>Apoie causas ambientais</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Ações Diárias -->
+        <section id="acoes" class="acoes">
+            <h2>🌎 Ações que Fazem a Diferença</h2>
+            <div class="acoes-grid">
+                <div class="acao-item">
+                    <div class="icon">🚰</div>
+                    <h4>Economize Água</h4>
+                    <p>Feche a torneira e reutilize</p>
+                </div>
+                <div class="acao-item">
+                    <div class="icon">💡</div>
+                    <h4>Energia Consciente</h4>
+                    <p>Desligue aparelhos na tomada</p>
+                </div>
+                <div class="acao-item">
+                    <div class="icon">♻️</div>
+                    <h4>Recicle</h4>
+                    <p>Separe o lixo corretamente</p>
+                </div>
+                <div class="acao-item">
+                    <div class="icon">🚲</div>
+                    <h4>Transporte Verde</h4>
+                    <p>Use bicicleta ou transporte público</p>
+                </div>
+                <div class="acao-item">
+                    <div class="icon">🌳</div>
+                    <h4>Plante Árvores</h4>
+                    <p>Ajude a reflorestar áreas</p>
+                </div>
+                <div class="acao-item">
+                    <div class="icon">🛍️</div>
+                    <h4>Consumo Consciente</h4>
+                    <p>Evite plásticos descartáveis</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rodapé -->
+        <footer class="footer">
+            <h3>🌱 Juntos pelo Planeta</h3>
+            <p>Pequenas atitudes geram grandes mudanças. Faça sua parte!</p>
+            <br>
+            <p>📧 Contato: <a href="mailto:meioambiente@exemplo.com">meioambiente@exemplo.com</a></p>
+            <p>📱 Siga-nos nas redes sociais</p>
+            <br>
+            <small>© 2024 - Todos os direitos reservados | Projeto Educacional</small>
+        </footer>
+    </div>
+</body>
+</html>
